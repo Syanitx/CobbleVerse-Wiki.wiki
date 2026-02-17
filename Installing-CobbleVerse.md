@@ -1,9 +1,12 @@
 # Installing CobbleVerse
 
 ## 1. Downloading
+![sigma-meme de fou](https://github.com/user-attachments/assets/eafd860c-2260-4122-8996-6032beb2e5f0)
+
 
 - **CurseForge/Modrinth**: Search for "CobbleVerse" and click Install.
 - **Manual**: Download the modpack ZIP and import it into your launcher.
+![sigma-meme de fou](https://github.com/user-attachments/assets/b6375db0-3fe5-44b4-8094-0bcdf7d1dfb4)
 
 ## 2. Starting Your Game
 
